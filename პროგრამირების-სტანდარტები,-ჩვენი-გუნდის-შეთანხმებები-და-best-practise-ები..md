@@ -38,6 +38,15 @@
 
 `var var3 = Convert.ToInt32(Console.ReadLine());`
 
+# PCL ის წერის დროს
+
+გამომდინარე იქიდან, რომ კონკრეტული პროექტის PCL ი უნდა ესმოდეს, ყველა დეველოპერს კომპანიაში,
+ამ PCL ისთვის საჭიროა დოკუმენტაცია, რომელსაც ხშირად ყველა დეველოპერი ვერ წერს.
+
+აქედან გამომდინარე თუ თქვენ მოგიწევთ PCL ის დაწერა, გთხოვთ, რომ ყველა ფუნქციისთვის
+გაწეროთ summary თეგები, რისი დახმარებითაც მობაილ დეველოპერები, ფუნქციაზე მარტივად წაიკითხვენ
+გამოძახების თანავე ინფორმაციას.
+
 # Naming კონვენციები
 
 > Generic ტიპებზე
@@ -53,4 +62,10 @@ Generic T ტიპების სახელები უნდა მოვ�
 `public static IEnumerable<TSource> Where<TSource>(this IEnumerable<TSource> collection, Func<TSource,bool> predicate)`
 
 `public static TResult GetResult<TResult>()`
+
+> ლოკალურ და გლობალურ ცვლადებზე,field ებზე და property ებზე
+
+როდესაც მოგიწევთ private field ის შექმნა მისი სახელი ყოველთვის დაიზწეთ დაბალი ტირეთი.
+
+`private int _myAge;`
 
