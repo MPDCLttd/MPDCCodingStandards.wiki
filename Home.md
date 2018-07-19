@@ -1,1 +1,3 @@
-Welcome to the MPDC_Coding_Standarts_And_Conventions wiki!
+მოგესალმებით MPDC ის wiki გვერდზე.
+
+სხვადსახვა საკითხზე დაწერილი დოკუმენტაციები, შეგიძლიათ იხილოთ მარჯვნივ სარჩევში.
